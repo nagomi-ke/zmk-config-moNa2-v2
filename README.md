@@ -1,3 +1,11 @@
+## ローカルビルド (Mac mini)
+
+Mac mini で west / Zephyr SDK を使ってローカルビルドする手順は
+[docs/mac-mini-setup.md](docs/mac-mini-setup.md) を参照してください。
+セットアップは `./scripts/setup-mac.sh`、ビルドは `./scripts/build.sh right|left|reset|all` で行えます。
+
+---
+
 COROPITを使用する方は以下のようにコードを編集してください。
 
 mona2_r.overlay
